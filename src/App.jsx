@@ -19,7 +19,7 @@ const STATUT_MAP = Object.fromEntries(STATUTS.map(s=>[s.label,s]));
 
 const DEFAULT_USERS = [
   { id:1, username:"admin", password:"admin123", role:"admin", nom:"Administrateur" },
-  { id:2, username:"juge1", password:"juge123",  role:"juge",  nom:"Juge Dupont" },
+  { id:2, username:"gmorrow", password:"azerty",  role:"juge",  nom:"Gaspar Morrow" },
 ];
 
 const SAMPLE_AFFAIRES = [
